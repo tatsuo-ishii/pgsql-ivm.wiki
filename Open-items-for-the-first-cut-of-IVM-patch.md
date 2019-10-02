@@ -1,1 +1,1 @@
-Welcome to the pgsql-ivm wiki!
+* Allow to dump/restore incremental materialized views.
